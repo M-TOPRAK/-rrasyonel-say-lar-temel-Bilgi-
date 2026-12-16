@@ -1,0 +1,198 @@
+/* Renkler ve boyutlar √2 = 1,41421356237... rakamlarından alındı (README'ye bak) */
+
+body {
+  font-family: Georgia, serif;
+  line-height: 1.414;
+  max-width: 56.57rem;
+  margin: 0 auto;
+  padding: 0 20px;
+  background: hsl(54, 40%, 95%);
+  color: hsl(213, 30%, 12%);
+}
+
+a {
+  color: hsl(202, 60%, 35%);
+}
+
+header,
+footer {
+  text-align: center;
+  padding: 8px 0;
+}
+
+header h1 {
+  font-size: 28px;
+  color: hsl(213, 50%, 28%);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px;
+  background: hsl(213, 50%, 28%);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a.aktif {
+  color: hsl(54, 80%, 80%);
+  font-weight: bold;
+}
+
+h2 {
+  margin-top: 16px;
+  color: hsl(202, 60%, 35%);
+  border-bottom: 1px solid hsl(13, 70%, 50%);
+}
+
+img {
+  display: block;
+  max-width: 260px;
+  width: 100%;
+  margin: 24px auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  background: white;
+}
+
+th,
+td {
+  border: 1px solid hsl(213, 20%, 70%);
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: hsl(213, 50%, 28%);
+  color: white;
+}
+
+.bilgi {
+  border-left: 8px solid hsl(13, 70%, 50%);
+  background: hsl(13, 70%, 96%);
+  padding: 4px 16px;
+  margin: 16px 0;
+}
+
+.kaynakca {
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-family: inherit;
+  border: 1px solid hsl(213, 20%, 70%);
+}
+
+button {
+  margin-top: 12px;
+  padding: 16px;
+}
+
+footer {
+  margin-top: 32px;
+}
+
+/* Görseller ve zaman çizelgesi */
+figure {
+  margin: 24px 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 420px;
+  margin: 0 auto 8px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.zaman {
+  list-style: none;
+  margin: 16px 0;
+  padding: 0 0 0 20px;
+  border-left: 8px solid hsl(213, 50%, 28%);
+}
+
+.zaman li {
+  position: relative;
+  padding: 8px 0 8px 16px;
+}
+
+.zaman li::before {
+  content: "";
+  position: absolute;
+  left: -32px;
+  top: 14px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: hsl(13, 70%, 50%);
+  border: 3px solid hsl(54, 40%, 95%);
+  box-sizing: border-box;
+}
+
+.zaman strong {
+  color: hsl(13, 70%, 40%);
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+}
+
+/* Küçük ekranlar için düzenleme */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+}
+
+/* Üzerine gelince */
+a:hover {
+  color: hsl(13, 70%, 50%);
+}
+
+tr:hover td {
+  background: hsl(54, 40%, 95%);
+}
+
+button {
+  background: hsl(213, 50%, 28%);
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+button:hover {
+  background: hsl(202, 60%, 35%);
+}
